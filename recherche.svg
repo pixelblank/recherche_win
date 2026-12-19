@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 26 26">
+  <defs>
+    <style>
+      .cls-1{fill:#ffffff}
+      .cls-2{fill:none;stroke:#000000;stroke-width:4;stroke-miterlimit:10}
+      .cls-3{fill:none;stroke:#000000;stroke-width:2;stroke-miterlimit:10}
+    </style>
+    <clipPath id="clip-path-1">
+      <path d="M9.815 8.627 C9.815 4.338 13.292 0.861 17.58 0.861 C21.869 0.861 25.346 4.338 25.346 8.627 C25.346 12.916 21.869 16.392 17.58 16.392 C13.292 16.392 9.815 12.916 9.815 8.627 Z"/>
+    </clipPath>
+  </defs>
+  <title>recherche</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <g>
+        <circle cx="17.58" cy="8.627" r="7.765" class="cls-1"/>
+        <circle cx="17.58" cy="8.627" r="7.765" class="cls-2" clip-path="url(#clip-path-1)"/>
+      </g>
+      <line x1="12.38" y1="13.413" x2="0.654" y2="25.139" class="cls-3"/>
+    </g>
+  </g>
+</svg>

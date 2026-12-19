@@ -1,0 +1,4 @@
+# Fichiers g?n?r?s ou propres ? ce PC
+*.exe
+*.lnk
+*.backup.ps1
